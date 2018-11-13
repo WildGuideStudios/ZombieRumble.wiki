@@ -14,6 +14,8 @@
 
 ### Scripts
 
+[All Scripts](https://github.com/WildGuideStudios/ZombieRumble/wiki/Scripts)
+
 ## Work In Progress
 
 ### To Do
