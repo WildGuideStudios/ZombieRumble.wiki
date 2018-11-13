@@ -1,1 +1,13 @@
 Welcome to the MNZR wiki!
+
+# Table of Contents
+
+### Game Events
+
+[Main Menu, Level Select, and Pause Menu](https://github.com/c0nques7/AASTestGame/wiki/Main-Menu,-Level-Select,-and-Pause-Menu)
+
+[Combat](https://github.com/c0nques7/AASTestGame/wiki/Combat)
+
+[Target Gallery](https://github.com/c0nques7/AASTestGame/wiki/Target-Gallery)
+
+[Timer, Fastest Time, Scoring, Points and High Score.](https://github.com/c0nques7/AASTestGame/wiki/Timer,-Fastest-Time,-Scoring,-Points-and-High-Score)
