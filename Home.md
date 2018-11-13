@@ -12,12 +12,12 @@
 
 [Timer, Fastest Time, Scoring, Points and High Score.](https://github.com/c0nques7/AASTestGame/wiki/Timer,-Fastest-Time,-Scoring,-Points-and-High-Score)
 
-# Work In Progress
+## Work In Progress
 
-## To Do
+### To Do
 
-## In Progress
+### In Progress
 
-## Complete
+### Complete
 
-### Reference/Helpful Documents
+## Reference/Helpful Documents
