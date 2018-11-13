@@ -1,11 +1,4 @@
-# ArmControllerScript.cs
-'{using UnityEngine;
-using UnityEngine.UI;
-using System.Collections;
-using System.Collections.Generic;
-
-public class ArmControllerScript : MonoBehaviour {
-        	
+'     	
 	public GameObject FloatingTextPrefab;
 
 	public GameObject Bullet;
@@ -1100,4 +1093,4 @@ public class ArmControllerScript : MonoBehaviour {
 			}
 		}
 	}
-}}`
+}'
