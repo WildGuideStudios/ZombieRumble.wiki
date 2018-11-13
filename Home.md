@@ -18,6 +18,9 @@
 
 [All Scripts](https://github.com/WildGuideStudios/ZombieRumble/wiki/Scripts)
 
+### Asset Packages
+[All Asset Packages](https://github.com/WildGuideStudios/ZombieRumble/wiki/Asset-Packages)
+
 ## Work In Progress
 
 ### To Do
