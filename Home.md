@@ -6,7 +6,7 @@ Welcome to the MNZR wiki!
 
 [Main Menu, Level Select, and Pause Menu](https://github.com/c0nques7/AASTestGame/wiki/Main-Menu,-Level-Select,-and-Pause-Menu)
 
-[Combat](https://github.com/c0nques7/AASTestGame/wiki/Combat)
+[Combat](https://github.com/WildGuideStudios/ZombieRumble/wiki/Combat)
 
 [Target Gallery](https://github.com/c0nques7/AASTestGame/wiki/Target-Gallery)
 
