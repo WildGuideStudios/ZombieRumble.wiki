@@ -1,5 +1,7 @@
 '     	
 
+	public GameObject FloatingTextPrefab;
+
 	public GameObject Bullet;
 
 	public float Bullet_Velocity;
@@ -1092,4 +1094,5 @@
 			}
 		}
 	}
-}'
+}
+'
