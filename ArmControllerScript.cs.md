@@ -1,8 +1,12 @@
 # ArmControllerScript
 
 ## Associated Scripts
-ZombieHealth.cs
-ProjectileScript.cs
+* [ZombieHealth.cs](https://github.com/WildGuideStudios/ZombieRumble/wiki/ZombieHealth.cs)
+* [ProjectileScript.cs](https://github.com/WildGuideStudios/ZombieRumble/wiki/ProjectileScript.cs)
+
+## Asset Package Name
+
+Low Poly FPS
 
 
 
