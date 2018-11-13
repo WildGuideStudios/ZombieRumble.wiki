@@ -2,6 +2,8 @@
 
 # Table of Contents
 
+### External Links
+
 ### Game Events
 
 [Main Menu, Level Select, and Pause Menu](https://github.com/WildGuideStudios/ZombieRumble/wiki/Main-Menu,-Level-Select,-and-Pause-Menu)
