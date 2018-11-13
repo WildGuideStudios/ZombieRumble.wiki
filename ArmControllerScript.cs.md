@@ -1,5 +1,5 @@
 '     	Game code goes after this statement.
-	public GameObject FloatingTextPrefab;
+	public GameObject FloatingTextPrefab
 
 	public GameObject Bullet;
 
