@@ -1,4 +1,4 @@
-Welcome to the MNZR wiki!
+## Welcome to the MNZR wiki!
 
 # Table of Contents
 
@@ -12,7 +12,7 @@ Welcome to the MNZR wiki!
 
 [Timer, Fastest Time, Scoring, Points and High Score.](https://github.com/c0nques7/AASTestGame/wiki/Timer,-Fastest-Time,-Scoring,-Points-and-High-Score)
 
-### Work In Progress
+# Work In Progress
 
 ## To Do
 
