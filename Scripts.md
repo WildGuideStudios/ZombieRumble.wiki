@@ -44,7 +44,7 @@ In here you will find all of the scripts utilized by MNZR
 * AnimatorOverrideControllerExtensions.cs
 * UiControllerSettings.cs
 * UIControllerInspections.cs
-* ArmControllerScript.cs
+* [ArmControllerScript.cs](https://github.com/WildGuideStudios/ZombieRumble/wiki/ArmControllerScript.cs)
 * FloatingText.cs
 * GameManager.cs
 * GameOverManager.cs
