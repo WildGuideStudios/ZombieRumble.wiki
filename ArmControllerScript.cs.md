@@ -1,5 +1,4 @@
 '     	
-
 	public GameObject FloatingTextPrefab;
 
 	public GameObject Bullet;
