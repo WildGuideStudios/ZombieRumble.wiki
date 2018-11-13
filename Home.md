@@ -8,6 +8,6 @@ Welcome to the MNZR wiki!
 
 [Combat](https://github.com/WildGuideStudios/ZombieRumble/wiki/Combat)
 
-[Target Gallery](https://github.com/c0nques7/AASTestGame/wiki/Target-Gallery)
+[Target Gallery](https://github.com/WildGuideStudios/ZombieRumble/wiki/Target-Gallery)
 
 [Timer, Fastest Time, Scoring, Points and High Score.](https://github.com/c0nques7/AASTestGame/wiki/Timer,-Fastest-Time,-Scoring,-Points-and-High-Score)
